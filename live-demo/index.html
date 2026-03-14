@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link
+      rel="shortcut icon"
+      href="./assets/image/favicon.png"
+      type="image/x-icon"
+    />
+    <title>Airbook - React Native App</title>
+    <link rel="stylesheet" href="./assets/css/swiper.min.css" />
+  <script defer src="index.js"></script><link href="style.css" rel="stylesheet"></head>
+  <body>
+    <!-- Header Section -->
+    <section class="bg-bgColor relative overflow-hidden">
+      <img
+        src="./assets/image/hero_bg_img.png"
+        alt=""
+        class="absolute inset-0 opacity-20 h-full w-full"
+      />
+      <div class="absolute inset-0 bg-black/20"></div>
+      <img
+        src="./assets/image/hero_bottom_vector-1.png"
+        class="absolute bottom-0 left-0 right-0 z-20 max-h-[110px] w-full"
+        alt=""
+      />
+      <img
+        src="./assets/image/hero_bottom_vector-2.png"
+        class="absolute bottom-3 left-0 right-0 z-20 max-h-[100px] w-full"
+        alt=""
+      />
+
+      <div class="py-7 relative z-50">
+        <div class="flex justify-between items-center container">
+          <a href="./index.html" class="flex justify-start items-center gap-3">
+            <img src="./assets/image/logo.png" alt="" />
+          </a>
+          <a
+            href="#"
+            class="bg-white py-2 sm:py-4 px-3 sm:px-8 rounded-xl flex justify-center items-center gap-1 sm:gap-3"
+          >
+            <span class="font-semibold text-p1">Purchase Today </span>
+            <i
+              class="ph ph-arrow-right text-xl sm:text-2xl !leading-none text-p1 max-[350px]:hidden"
+            ></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero section start -->
+      <div class="text-white container grid grid-cols-12 max-lg:gap-6 pb-10">
+        <div
+          class="flex flex-col items-start justify-center col-span-12 lg:col-span-6 xxl:col-span-7 relative z-10"
+        >
+          <div
+            class="flex justify-start items-center gap-3 bg-p1 w-fit py-2 pl-2 pr-4 sm:pr-8 rounded-full"
+          >
+            <span
+              class="px-[5px] sm:px-2 sm:py-1 bg-white rounded-full flex justify-center items-center !leading-none"
+              ><i class="ph-fill ph-sun text-p1 text-lg sm:text-xl"></i
+            ></span>
+
+            <p class="font-semibold">Light Mode</p>
+          </div>
+
+          <h1 class="pt-4 text-2xl md:text-4xl xxl:text-6xl font-semibold">
+            Airbook - Booking React Native App
+          </h1>
+
+          <ul
+            class="pt-4 xl:pt-8 flex justify-start items-center gap-3 xl:gap-6 flex-wrap"
+          >
+            <li class="flex justify-start items-center gap-3">
+              <span
+                class="p-1 sm:p-2 rounded-full bg-p1 flex justify-center items-center"
+                ><i class="ph ph-check"></i
+              ></span>
+              <p class="font-semibold">Easily to Customize</p>
+            </li>
+            <li class="flex justify-start items-center gap-3">
+              <span
+                class="p-1 sm:p-2 rounded-full bg-p1 flex justify-center items-center"
+                ><i class="ph ph-check"></i
+              ></span>
+              <p class="font-semibold">Light / Dark Mode</p>
+            </li>
+            <li class="flex justify-start items-center gap-3">
+              <span
+                class="p-1 sm:p-2 rounded-full bg-p1 flex justify-center items-center"
+                ><i class="ph ph-check"></i
+              ></span>
+              <p class="font-semibold">Easy Use Design System</p>
+            </li>
+            <li class="flex justify-start items-center gap-3">
+              <span
+                class="p-1 sm:p-2 rounded-full bg-p1 flex justify-center items-center"
+                ><i class="ph ph-check"></i
+              ></span>
+              <p class="font-semibold">Easily Scalable</p>
+            </li>
+            <li class="flex justify-start items-center gap-3">
+              <span
+                class="p-1 sm:p-2 rounded-full bg-p1 flex justify-center items-center"
+                ><i class="ph ph-check"></i
+              ></span>
+              <p class="font-semibold">100+ UI Design Screens</p>
+            </li>
+          </ul>
+          <div class="flex justify-start flex-col items-start">
+            <div
+              class="pt-4 xl:pt-8 flex justify-start items-center gap-3 sm:gap-6"
+            >
+              <div
+                class="max-w-[100px] md:max-w-[150px] xl:max-w-[200px] rounded-2xl overflow-hidden"
+              >
+                <img src="./assets/image/qr-code.png" alt="" />
+              </div>
+              <div class="">
+                <a
+                  href=""
+                  class="py-3 px-3 sm:px-5 rounded-xl bg-white text-black font-semibold flex justify-center items-center gap-3"
+                >
+                  <span
+                    class="size-8 sm:size-[40px] rounded-full bg-p1 text-white flex justify-center items-center"
+                  >
+                    <i class="ph ph-shopping-cart text-xl sm:text-2xl"></i
+                  ></span>
+
+                  Purchase Today</a
+                >
+              </div>
+            </div>
+            <p
+              class="pt-2 font-semibold text-center max-lg:text-sm max-w-[100px] md:max-w-[200px] lg:max-xxl:pb-12"
+            >
+              Scan To View On Your Mobile Device
+            </p>
+          </div>
+        </div>
+        <div
+          class="col-span-12 lg:col-span-5 -mb-10 md:-mb-6 flex justify-end items-end"
+        >
+          <div class="relative z-10">
+            <img src="./assets/image/hero-img.png" class="" alt="" />
+          </div>
+        </div>
+      </div>
+      <!-- Hero section end -->
+    </section>
+
+    <section class="sbp-30 max-lg:pt-4">
+      <div class="container">
+        <div class="text-center flex justify-center items-center flex-col">
+          <p class="text-p1 font-semibold">Onboarding Screen</p>
+          <h2 class="heading-2 font-semibold pt-4">Onboarding App Screens</h2>
+          <p class="pt-3 sm:pt-6 text-bodyFont max-w-[600px]">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor magna aliqua, magna aliqua.
+          </p>
+        </div>
+
+        <div class="flex justify-between items-center stp-15 gap-2 sm:gap-6">
+          <div class="">
+            <img src="./assets/image/2.png" alt="" />
+          </div>
+          <div class="">
+            <img src="./assets/image/3.png" alt="" />
+          </div>
+          <div class="">
+            <img src="./assets/image/4.png" alt="" />
+          </div>
+          <div class="">
+            <img src="./assets/image/5.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sbp-30 stp-30 bg-softBg">
+      <div class="container">
+        <div class="text-center flex justify-center items-center flex-col">
+          <p class="text-p1 font-semibold">App Features</p>
+          <h2 class="heading-2 font-semibold pt-4">Our App Features</h2>
+          <p class="pt-3 sm:pt-6 text-bodyFont max-w-[600px]">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor magna aliqua, magna aliqua.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-12 stp-15 gap-2 sm:gap-6 text-center">
+          <div
+            class="group p-3 lg:p-7 rounded-2xl border border-bodyFont/50 hover:border-p1 flex justify-center items-center flex-col hover:bg-p1 duration-700 col-span-12 md:col-span-4"
+          >
+            <div
+              class="p-3 lg:p-7 bg-p1 group-hover:bg-white duration-700 rounded-full"
+            >
+              <svg
+                width="64"
+                height="64"
+                viewBox="0 0 64 64"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M32.0001 61.3255C48.1737 61.3255 61.3334 48.1745 61.3334 32.0078C61.3334 15.9594 48.2227 2.6745 32.0001 2.6745C15.8265 2.6745 2.66675 15.8342 2.66675 32.0078C2.66675 48.2077 15.9326 61.3255 32.0001 61.3255ZM32.0001 57.77C25.7556 57.77 20.0247 55.5369 15.5589 51.831L21.2375 46.1524C23.3703 49.8962 27.3941 52.4314 32.007 52.4314C32.2761 52.4314 32.5487 52.4228 32.823 52.4054C38.0642 52.0699 42.3843 48.3478 43.8478 43.3797C44.0345 43.2986 44.1795 43.1506 44.2735 42.9714H45.2657C46.0539 42.9714 46.6963 43.6137 46.6963 44.4019V45.3429C46.6963 45.8342 47.0938 46.2318 47.5851 46.2318C48.0765 46.2318 48.474 45.8342 48.474 45.3429V44.4019C48.474 42.6328 47.0348 41.1936 45.2657 41.1936H44.2859C44.344 40.6924 44.3837 40.1856 44.3837 39.6693V35.8776H45.2657C46.0539 35.8776 46.6962 36.52 46.6962 37.3082V38.2474C46.6962 38.7387 47.0938 39.1363 47.5851 39.1363C48.0765 39.1363 48.474 38.7387 48.474 38.2474V37.3082C48.474 35.5391 47.0348 34.0998 45.2657 34.0998H44.3837V28.7821H45.2657C46.0539 28.7821 46.6962 29.4245 46.6962 30.2127V31.1537C46.6962 31.645 47.0938 32.0426 47.5851 32.0426C48.0765 32.0426 48.474 31.645 48.474 31.1537V30.2127C48.474 28.4436 47.0348 27.0043 45.2657 27.0043H44.3837V26.9731C44.3837 25.8882 43.8853 24.9267 43.1173 24.2726L51.8295 15.5603C55.5409 20.0271 57.7779 25.7603 57.7779 32.0078C57.7779 46.2127 46.2136 57.77 32.0001 57.77ZM31.9931 18.1623C35.0765 18.1623 37.6285 20.4818 38.0018 23.4106H26.0088C26.4029 20.4523 28.9359 18.1623 31.9931 18.1623ZM41.8838 13.8238C42.1928 13.5148 42.6025 13.3446 43.0383 13.3446C43.4671 13.3446 43.8716 13.5113 44.1737 13.8134C44.8004 14.4419 44.7952 15.4696 44.1615 16.1033C43.5591 16.7075 42.4896 16.7092 41.8837 16.1033C41.2553 15.4748 41.2553 14.4523 41.8838 13.8238ZM41.3496 17.8944C41.8551 18.1831 42.4234 18.3498 43.0226 18.3498C43.4489 18.3498 43.8596 18.266 44.2441 18.118L39.669 22.6931C39.5086 21.8834 39.1973 21.136 38.8077 20.4363L41.3496 17.8944ZM32.9949 29.3672L32.889 29.4731V29.3672H32.9949ZM31.1112 31.2509L25.9897 36.3724C25.8819 36.3261 25.7637 36.2995 25.639 36.2995H21.3942V29.3672H31.1112V31.2509ZM21.3942 40.0547V38.0773H24.2848L21.4402 40.9219C21.4166 40.6349 21.3943 40.3475 21.3942 40.0547ZM23.9359 43.454H28.3126C28.8039 43.454 29.2015 43.0564 29.2015 42.5651C29.2015 42.0738 28.8039 41.6762 28.3126 41.6762H25.7136L31.1112 36.2787V50.6095C27.3714 50.3081 24.1793 48.0383 22.5525 44.8374L23.9359 43.454ZM32.889 34.5009L38.0227 29.3672H42.606V36.2995H38.5366C38.0452 36.2995 37.6477 36.697 37.6477 37.1884C37.6477 37.6797 38.0452 38.0773 38.5366 38.0773H42.606V39.6693C42.606 40.3543 42.5407 41.0242 42.4243 41.6762H35.8612C35.3699 41.6762 34.9723 42.0738 34.9723 42.5651C34.9723 43.0564 35.3699 43.454 35.8612 43.454H41.9483C40.559 47.3741 37.0848 50.2672 32.889 50.6104L32.889 34.5009ZM42.606 26.9731V27.5894H39.8004L41.8412 25.5486C42.2924 25.8727 42.606 26.3761 42.606 26.9731ZM25.073 25.1884H37.1737L34.7727 27.5894H21.3942V26.9731C21.3942 25.9887 22.1945 25.1884 23.1789 25.1884H25.073ZM17.3039 45.0582V44.4019C17.3039 43.6137 17.9463 42.9714 18.7345 42.9714H19.3907L17.3039 45.0582ZM32.0001 6.23006C38.6887 6.23006 44.7707 8.81242 49.357 13.0051L46.1824 16.1797C46.6523 14.9639 46.4054 13.5339 45.4306 12.5564C44.1494 11.2735 41.9115 11.2839 40.6268 12.5669C39.5245 13.6692 39.3555 15.3438 40.0926 16.6375L37.7631 18.967C36.3299 17.3922 34.285 16.3845 31.9931 16.3845C29.7097 16.3845 27.671 17.3889 26.2416 18.9716L23.9075 16.6375C24.6446 15.3437 24.4756 13.6691 23.3733 12.5668C22.0886 11.2839 19.8507 11.2734 18.5695 12.5564C17.25 13.8793 17.2552 16.0338 18.5816 17.3602C19.2205 17.9991 20.0695 18.3498 20.9775 18.3498C21.5768 18.3498 22.1451 18.1832 22.6507 17.8945L25.2023 20.4462C24.7077 21.3415 24.3884 22.3385 24.271 23.4106H23.1789C21.2153 23.4106 19.6164 25.0095 19.6164 26.9731V27.0043H18.7344C16.9653 27.0043 15.5261 28.4436 15.5261 30.2127V31.1537C15.5261 31.645 15.9237 32.0426 16.415 32.0426C16.9063 32.0426 17.3039 31.645 17.3039 31.1537V30.2127C17.3039 29.4245 17.9462 28.7821 18.7344 28.7821H19.6164V34.0998H18.7344C16.9653 34.0998 15.5261 35.5391 15.5261 37.3082V38.2474C15.5261 38.7387 15.9237 39.1363 16.415 39.1363C16.9063 39.1363 17.3039 38.7387 17.3039 38.2474V37.3082C17.3039 36.52 17.9462 35.8776 18.7344 35.8776H19.6164V40.0547C19.6164 40.4391 19.6397 40.818 19.6742 41.1936H18.7344C16.9653 41.1936 15.5261 42.6328 15.5261 44.4019V45.3429C15.5261 45.7501 15.8047 46.0787 16.178 46.184L13.0024 49.3596C8.80673 44.7755 6.2223 38.695 6.2223 32.0078C6.2223 17.7943 17.7865 6.23006 32.0001 6.23006ZM19.8386 16.1033C19.2049 15.4696 19.1997 14.4419 19.8265 13.8134C20.1285 13.5113 20.5331 13.3446 20.9619 13.3446C21.3976 13.3446 21.8074 13.5148 22.1164 13.8238C22.7449 14.4523 22.7449 15.4748 22.1164 16.1033C21.5105 16.7075 20.4411 16.7058 19.8386 16.1033Z"
+                  class="fill-white group-hover:fill-p1 duration-700"
+                />
+              </svg>
+            </div>
+
+            <h4
+              class="heading-4 text-p1 group-hover:text-white duration-700 pt-6 pb-3"
+            >
+              Bug Free
+            </h4>
+            <p class="text-bodyFont group-hover:text-white duration-700">
+              Improve readability, maintainability, and efficiency through the
+              implementation of clean coding practices.
+            </p>
+          </div>
+          <div
+            class="group p-3 lg:p-7 rounded-2xl border border-bodyFont/50 hover:border-p1 flex justify-center items-center flex-col hover:bg-p1 duration-700 col-span-12 md:col-span-4"
+          >
+            <div
+              class="p-3 lg:p-7 bg-p1 group-hover:bg-white duration-700 rounded-full"
+            >
+              <svg
+                width="64"
+                height="64"
+                viewBox="0 0 64 64"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g clip-path="url(#clip0_14210_8469)">
+                  <g clip-path="url(#clip1_14210_8469)">
+                    <path
+                      d="M60.8133 17.6147H42.0733C41.6187 17.6147 41.1773 17.7427 40.764 17.928C40.664 17.9707 40.5787 17.9987 40.48 18.0414L31.4027 23.32C31.0613 23.5054 30.7053 23.6467 30.336 23.7614C29.8093 23.932 29.2693 24.0174 28.728 24.0174H3.18667C1.42267 24.0174 0 25.4547 0 27.204V59.816C0 61.5667 1.42267 63.0027 3.18667 63.0027H60.8133C62.5773 63.0027 64 61.5654 64 59.816V20.8027C64 19.052 62.5773 17.6147 60.8133 17.6147ZM37.848 53.3574H9.348C8.75067 53.3574 8.26667 52.8734 8.26667 52.276C8.26667 51.6787 8.75067 51.1947 9.348 51.1947H37.848C38.4453 51.1947 38.9293 51.6787 38.9293 52.276C38.9293 52.8734 38.4453 53.3574 37.848 53.3574ZM54.5667 44.592H9.348C8.75067 44.592 8.26667 44.108 8.26667 43.5107C8.26667 42.9267 8.75067 42.444 9.348 42.444H54.5667C55.1507 42.444 55.6333 42.928 55.6333 43.5107C55.6333 44.108 55.1493 44.592 54.5667 44.592ZM54.5667 35.8414H9.348C8.75067 35.8414 8.26667 35.3574 8.26667 34.76C8.26667 34.1627 8.75067 33.6787 9.348 33.6787H54.5667C55.1507 33.6787 55.6333 34.1627 55.6333 34.76C55.6333 35.3574 55.1493 35.8414 54.5667 35.8414Z"
+                      class="fill-white group-hover:fill-p1 duration-700"
+                    />
+                    <path
+                      d="M7.11474 10.8986C7.11474 10.3013 7.59874 9.8173 8.19607 9.8173H55.7907C56.3881 9.8173 56.8721 10.3013 56.8721 10.8986V15.452H60.0454V9.83197C60.0454 8.06797 58.6227 6.64531 56.8587 6.64531H35.0161C34.0774 6.64531 33.1521 6.3893 32.3414 5.9333L24.5867 1.4373C24.0894 1.1533 23.5334 0.995972 22.9934 0.995972H7.12807C6.27474 0.995972 5.47741 1.33731 4.86541 1.9493C4.26807 2.54664 3.94141 3.3573 3.94141 4.1973V21.8693H7.11474V10.8986Z"
+                      class="fill-white group-hover:fill-p1 duration-700"
+                    />
+                    <path
+                      d="M28.728 21.8546C29.012 21.8546 29.2973 21.8266 29.568 21.7546C29.824 21.684 30.08 21.5693 30.3227 21.4413L39.4 16.1773C39.556 16.092 39.7267 16.0066 39.884 15.936C40.5667 15.6226 41.3213 15.452 42.0747 15.452H54.7093V11.98H9.27734V21.8546H28.728Z"
+                      class="fill-white group-hover:fill-p1 duration-700"
+                    />
+                  </g>
+                </g>
+                <defs>
+                  <clipPath id="clip0_14210_8469">
+                    <rect
+                      width="64"
+                      height="64"
+                      class="fill-white group-hover:fill-p1 duration-700"
+                    />
+                  </clipPath>
+                  <clipPath id="clip1_14210_8469">
+                    <rect
+                      width="64"
+                      height="64"
+                      class="fill-white group-hover:fill-p1 duration-700"
+                    />
+                  </clipPath>
+                </defs>
+              </svg>
+            </div>
+
+            <h4
+              class="heading-4 text-p1 group-hover:text-white duration-700 pt-6 pb-3"
+            >
+              Well Organized
+            </h4>
+            <p class="text-bodyFont group-hover:text-white duration-700">
+              Improve readability, maintainability, and efficiency through the
+              implementation of clean coding practices.
+            </p>
+          </div>
+          <div
+            class="group p-3 lg:p-7 rounded-2xl border border-bodyFont/50 hover:border-p1 flex justify-center items-center flex-col hover:bg-p1 duration-700 col-span-12 md:col-span-4"
+          >
+            <div
+              class="p-3 lg:p-7 bg-p1 group-hover:bg-white duration-700 rounded-full"
+            >
+              <svg
+                width="60"
+                height="60"
+                viewBox="0 0 60 60"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g clip-path="url(#clip0_14210_8474)">
+                  <path
+                    d="M53.4375 1.875H6.5625C3.97781 1.875 1.875 3.97781 1.875 6.5625V41.25C1.875 43.8347 3.97781 45.9375 6.5625 45.9375H21.9947L19.0781 52.5H9.375C9.12636 52.5 8.8879 52.5988 8.71209 52.7746C8.53627 52.9504 8.4375 53.1889 8.4375 53.4375C8.4375 56.0222 10.5403 58.125 13.125 58.125H46.875C49.4597 58.125 51.5625 56.0222 51.5625 53.4375C51.5625 53.1889 51.4637 52.9504 51.2879 52.7746C51.1121 52.5988 50.8736 52.5 50.625 52.5H40.9219L38.0053 45.9375H53.4375C56.0222 45.9375 58.125 43.8347 58.125 41.25V6.5625C58.125 3.97781 56.0222 1.875 53.4375 1.875ZM6.5625 3.75H53.4375C54.9881 3.75 56.25 5.01187 56.25 6.5625V37.5H3.75V6.5625C3.75 5.01187 5.01187 3.75 6.5625 3.75ZM46.875 56.25H13.125C12.5435 56.2493 11.9764 56.0687 11.5016 55.733C11.0268 55.3973 10.6674 54.923 10.4728 54.375H49.5272C49.3326 54.923 48.9732 55.3973 48.4984 55.733C48.0236 56.0687 47.4565 56.2493 46.875 56.25ZM38.8697 52.5H21.1303L24.0469 45.9375H35.9531L38.8697 52.5ZM53.4375 44.0625H6.5625C5.01187 44.0625 3.75 42.8006 3.75 41.25V39.375H56.25V41.25C56.25 42.8006 54.9881 44.0625 53.4375 44.0625Z"
+                    class="fill-white group-hover:fill-p1 duration-700"
+                  />
+                  <path
+                    d="M19.6875 17.8125C19.6875 18.0611 19.7863 18.2996 19.9621 18.4754C20.1379 18.6512 20.3764 18.75 20.625 18.75H22.0519C22.1503 19.0285 22.2632 19.3017 22.3903 19.5684L21.3816 20.5781C21.2944 20.6651 21.2253 20.7684 21.1781 20.8822C21.131 20.9959 21.1067 21.1178 21.1067 21.2409C21.1067 21.3641 21.131 21.486 21.1781 21.5997C21.2253 21.7134 21.2944 21.8168 21.3816 21.9037L24.0337 24.5559C24.1207 24.6431 24.2241 24.7122 24.3378 24.7594C24.4515 24.8065 24.5734 24.8308 24.6966 24.8308C24.8197 24.8308 24.9416 24.8065 25.0553 24.7594C25.1691 24.7122 25.2724 24.6431 25.3594 24.5559L26.3691 23.5472C26.6358 23.6743 26.909 23.7872 27.1875 23.8856V25.3125C27.1875 25.5611 27.2863 25.7996 27.4621 25.9754C27.6379 26.1512 27.8764 26.25 28.125 26.25H31.875C32.1236 26.25 32.3621 26.1512 32.5379 25.9754C32.7137 25.7996 32.8125 25.5611 32.8125 25.3125V23.8856C33.091 23.7872 33.3642 23.6743 33.6309 23.5472L34.6406 24.5559C34.7276 24.6431 34.8309 24.7122 34.9447 24.7594C35.0584 24.8065 35.1803 24.8308 35.3034 24.8308C35.4266 24.8308 35.5485 24.8065 35.6622 24.7594C35.7759 24.7122 35.8793 24.6431 35.9662 24.5559L38.6184 21.9037C38.7056 21.8168 38.7747 21.7134 38.8219 21.5997C38.869 21.486 38.8933 21.3641 38.8933 21.2409C38.8933 21.1178 38.869 20.9959 38.8219 20.8822C38.7747 20.7684 38.7056 20.6651 38.6184 20.5781L37.6097 19.5684C37.7368 19.3017 37.8497 19.0285 37.9481 18.75H39.375C39.6236 18.75 39.8621 18.6512 40.0379 18.4754C40.2137 18.2996 40.3125 18.0611 40.3125 17.8125V14.0625C40.3125 13.8139 40.2137 13.5754 40.0379 13.3996C39.8621 13.2238 39.6236 13.125 39.375 13.125H37.9481C37.8497 12.8465 37.7368 12.5733 37.6097 12.3066L38.6184 11.2969C38.7056 11.2099 38.7747 11.1066 38.8219 10.9928C38.869 10.8791 38.8933 10.7572 38.8933 10.6341C38.8933 10.5109 38.869 10.389 38.8219 10.2753C38.7747 10.1616 38.7056 10.0582 38.6184 9.97125L35.9662 7.31906C35.8793 7.23193 35.7759 7.1628 35.6622 7.11563C35.5485 7.06846 35.4266 7.04419 35.3034 7.04419C35.1803 7.04419 35.0584 7.06846 34.9447 7.11563C34.8309 7.1628 34.7276 7.23193 34.6406 7.31906L33.6309 8.32781C33.3639 8.20154 33.0907 8.08859 32.8125 7.98938V6.5625C32.8125 6.31386 32.7137 6.0754 32.5379 5.89959C32.3621 5.72377 32.1236 5.625 31.875 5.625H28.125C27.8764 5.625 27.6379 5.72377 27.4621 5.89959C27.2863 6.0754 27.1875 6.31386 27.1875 6.5625V7.98938C26.909 8.08778 26.6358 8.20075 26.3691 8.32781L25.3594 7.32C25.2724 7.23286 25.1691 7.16373 25.0553 7.11657C24.9416 7.0694 24.8197 7.04512 24.6966 7.04512C24.5734 7.04512 24.4515 7.0694 24.3378 7.11657C24.2241 7.16373 24.1207 7.23286 24.0337 7.32L21.3816 9.97219C21.2944 10.0592 21.2253 10.1625 21.1781 10.2762C21.131 10.39 21.1067 10.5119 21.1067 10.635C21.1067 10.7581 21.131 10.88 21.1781 10.9938C21.2253 11.1075 21.2944 11.2108 21.3816 11.2978L22.3903 12.3075C22.2632 12.5742 22.1503 12.8474 22.0519 13.1259H20.625C20.3764 13.1259 20.1379 13.2247 19.9621 13.4005C19.7863 13.5763 19.6875 13.8148 19.6875 14.0634V17.8125ZM21.5625 15H22.7456C22.9534 14.9999 23.1553 14.9309 23.3196 14.8036C23.4838 14.6763 23.6012 14.4981 23.6531 14.2969C23.8069 13.7016 24.0413 13.1344 24.3516 12.6103C24.4572 12.4313 24.5003 12.2223 24.4741 12.0161C24.448 11.8099 24.3541 11.6183 24.2072 11.4713L23.3709 10.635L24.6975 9.30844L25.5338 10.1447C25.6807 10.2918 25.8723 10.3858 26.0786 10.4119C26.2848 10.438 26.4939 10.3948 26.6728 10.2891C27.1995 9.97832 27.7672 9.7432 28.3594 9.59062C28.5606 9.53867 28.7388 9.42135 28.8661 9.25708C28.9934 9.09282 29.0624 8.89093 29.0625 8.68313V7.5H30.9375V8.68313C30.9376 8.89093 31.0066 9.09282 31.1339 9.25708C31.2612 9.42135 31.4394 9.53867 31.6406 9.59062C32.2359 9.74437 32.8031 9.97875 33.3272 10.2891C33.6956 10.5056 34.1644 10.4456 34.4662 10.1447L35.3025 9.30844L36.6291 10.635L35.7928 11.4713C35.6458 11.6182 35.5517 11.8098 35.5256 12.0161C35.4995 12.2223 35.5427 12.4314 35.6484 12.6103C35.9588 13.1353 36.1931 13.7025 36.3469 14.2969C36.3988 14.4981 36.5161 14.6763 36.6804 14.8036C36.8447 14.9309 37.0466 14.9999 37.2544 15H38.4375V16.875H37.2544C37.0466 16.8751 36.8447 16.9441 36.6804 17.0714C36.5161 17.1987 36.3988 17.3769 36.3469 17.5781C36.1946 18.1704 35.9595 18.7382 35.6484 19.2647C35.5428 19.4437 35.4997 19.6527 35.5259 19.8589C35.552 20.0651 35.6459 20.2567 35.7928 20.4037L36.6291 21.24L35.3025 22.5666L34.4662 21.7303C34.3192 21.5835 34.1275 21.4897 33.9214 21.4636C33.7152 21.4375 33.5062 21.4805 33.3272 21.5859C32.8005 21.8967 32.2328 22.1318 31.6406 22.2844C31.4394 22.3363 31.2612 22.4536 31.1339 22.6179C31.0066 22.7822 30.9376 22.9841 30.9375 23.1919V24.375H29.0625V23.1919C29.0624 22.9841 28.9934 22.7822 28.8661 22.6179C28.7388 22.4536 28.5606 22.3363 28.3594 22.2844C27.7671 22.1321 27.1993 21.897 26.6728 21.5859C26.4938 21.4803 26.2848 21.4372 26.0786 21.4634C25.8724 21.4895 25.6808 21.5834 25.5338 21.7303L24.6975 22.5666L23.3709 21.24L24.2072 20.4037C24.3543 20.2568 24.4483 20.0652 24.4744 19.8589C24.5005 19.6527 24.4573 19.4436 24.3516 19.2647C24.0408 18.738 23.8057 18.1703 23.6531 17.5781C23.6012 17.3769 23.4838 17.1987 23.3196 17.0714C23.1553 16.9441 22.9534 16.8751 22.7456 16.875H21.5625V15Z"
+                    class="fill-white group-hover:fill-p1 duration-700"
+                  />
+                  <path
+                    d="M30 19.6875C32.0681 19.6875 33.75 18.0056 33.75 15.9375C33.75 13.8694 32.0681 12.1875 30 12.1875C27.9319 12.1875 26.25 13.8694 26.25 15.9375C26.25 18.0056 27.9319 19.6875 30 19.6875ZM30 14.0625C31.0341 14.0625 31.875 14.9034 31.875 15.9375C31.875 16.9716 31.0341 17.8125 30 17.8125C28.9659 17.8125 28.125 16.9716 28.125 15.9375C28.125 14.9034 28.9659 14.0625 30 14.0625ZM5.625 15H17.8125V16.875H5.625V15ZM12.8503 12.8503L16.3256 9.375H19.6875V7.5H15.9375C15.8144 7.49987 15.6924 7.52407 15.5787 7.57121C15.4649 7.61835 15.3616 7.6875 15.2747 7.77469L11.7994 11.25H5.625V13.125H12.1875C12.4359 13.125 12.675 13.0266 12.8503 12.8503ZM15.2747 24.1003C15.3616 24.1875 15.4649 24.2566 15.5787 24.3038C15.6924 24.3509 15.8144 24.3751 15.9375 24.375H19.6875V22.5H16.3256L12.8503 19.0247C12.7634 18.9375 12.6601 18.8684 12.5463 18.8212C12.4326 18.7741 12.3106 18.7499 12.1875 18.75H5.625V20.625H11.7994L15.2747 24.1003ZM42.1875 15H54.375V16.875H42.1875V15ZM47.1497 12.8503C47.2366 12.9375 47.3399 13.0066 47.4537 13.0538C47.5674 13.1009 47.6894 13.1251 47.8125 13.125H54.375V11.25H48.2006L44.7253 7.77469C44.6384 7.6875 44.5351 7.61835 44.4213 7.57121C44.3076 7.52407 44.1856 7.49987 44.0625 7.5H40.3125V9.375H43.6744L47.1497 12.8503ZM47.1497 19.0247L43.6744 22.5H40.3125V24.375H44.0625C44.3109 24.375 44.55 24.2766 44.7253 24.1003L48.2006 20.625H54.375V18.75H47.8125C47.6894 18.7499 47.5674 18.7741 47.4537 18.8212C47.3399 18.8684 47.2366 18.9375 47.1497 19.0247ZM20.4309 28.3997L17.6184 31.2122C17.5313 31.2992 17.4622 31.4025 17.415 31.5162C17.3678 31.63 17.3436 31.7519 17.3436 31.875C17.3436 31.9981 17.3678 32.12 17.415 32.2338C17.4622 32.3475 17.5313 32.4508 17.6184 32.5378L20.4309 35.3503L21.7566 34.0247L19.6069 31.875L21.7566 29.7253L20.4309 28.3997ZM39.5691 28.3997L38.2434 29.7253L40.3931 31.875L38.2434 34.0247L39.5691 35.3503L42.3816 32.5378C42.4687 32.4508 42.5378 32.3475 42.585 32.2338C42.6322 32.12 42.6564 31.9981 42.6564 31.875C42.6564 31.7519 42.6322 31.63 42.585 31.5162C42.5378 31.4025 42.4687 31.2992 42.3816 31.2122L39.5691 28.3997ZM30 32.8125H31.875V34.6875H30V32.8125ZM33.75 32.8125H35.625V34.6875H33.75V32.8125Z"
+                    class="fill-white group-hover:fill-p1 duration-700"
+                  />
+                  <path
+                    d="M24.5444 34.269L27.282 28.6511L28.9675 29.4725L26.23 35.0903L24.5444 34.269Z"
+                    class="fill-white group-hover:fill-p1 duration-700"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_14210_8474">
+                    <rect
+                      width="60"
+                      height="60"
+                      class="fill-white group-hover:fill-p1 duration-700"
+                    />
+                  </clipPath>
+                </defs>
+              </svg>
+            </div>
+
+            <h4
+              class="heading-4 text-p1 group-hover:text-white duration-700 pt-6 pb-3"
+            >
+              Clean coding
+            </h4>
+            <p class="text-bodyFont group-hover:text-white duration-700">
+              Improve readability, maintainability, and efficiency through the
+              implementation of clean coding practices.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sbp-30 stp-30">
+      <div class="container">
+        <div class="text-center flex justify-center items-center flex-col">
+          <p class="text-p1 font-semibold">Authentication Screen</p>
+          <h2 class="heading-2 font-semibold pt-4">
+            Authentication App Screens
+          </h2>
+          <p class="pt-3 sm:pt-6 text-bodyFont max-w-[600px]">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor magna aliqua, magna aliqua.
+          </p>
+        </div>
+
+        <div class="flex justify-center items-center relative px-10">
+          <div class="swiper mobile-screens-carousel stp-15 gap-2 sm:gap-6">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img src="./assets/image/6.png" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="./assets/image/7.png" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="./assets/image/8.png" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="./assets/image/9.png" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="./assets/image/10.png" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="./assets/image/11.png" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="./assets/image/12.png" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="./assets/image/13.png" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="./assets/image/14.png" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="./assets/image/15.png" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="./assets/image/16.png" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="./assets/image/76.png" alt="" />
+              </div>
+            </div>
+          </div>
+          <div
+            class="absolute top-1/2 left-0 w-full flex justify-between items-center z-50"
+          >
+            <div
+              class="ara-prev size-8 sm:size-12 flex justify-center items-center bg-p1 rounded-full text-white text-lg sm:text-2xl -ml-3 sm:-ml-6"
+            >
+              <i class="ph ph-caret-left"></i>
+            </div>
+            <div
+              class="ara-next size-8 sm:size-12 flex justify-center items-center bg-p1 rounded-full text-white text-lg sm:text-2xl -mr-3 sm:-mr-6"
+            >
+              <i class="ph ph-caret-right"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sbp-30 stp-30 bg-softBg">
+      <div class="container">
+        <div class="text-center flex justify-center items-center flex-col">
+          <p class="text-p1 font-semibold">Mobile Screen</p>
+          <h2 class="heading-2 font-semibold pt-4">Different App Screens</h2>
+          <p class="pt-3 sm:pt-6 text-bodyFont max-w-[600px]">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor magna aliqua, magna aliqua.
+          </p>
+        </div>
+
+        <div class="flex justify-center items-center relative lg:px-20">
+          <div class="swiper pages-3d-swiper stp-15">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/17.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/18.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/19.png" alt="" />
+              </div>
+
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/23.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/24.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/25.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/26.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/27.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/28.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/29.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/30.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/31.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/32.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/33.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/34.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/35.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/36.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/37.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/38.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/39.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/40.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/41.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/42.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/43.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/44.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/45.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/46.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/47.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/48.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/49.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/50.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/51.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/52.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/53.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/54.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/55.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/56.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/57.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/58.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/59.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/60.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/61.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/62.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/63.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/64.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/65.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/66.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/67.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/68.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/69.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/70.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/71.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/72.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/73.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/74.png" alt="" />
+              </div>
+              <div class="swiper-slide max-w-[450px]">
+                <img src="./assets/image/75.png" alt="" />
+              </div>
+            </div>
+          </div>
+          <div
+            class="absolute top-1/2 left-0 w-full flex justify-between items-center z-50"
+          >
+            <div
+              class="ara-prev2 size-8 sm:size-12 flex justify-center items-center bg-p1 rounded-full text-white text-lg sm:text-2xl -ml-3 sm:-ml-6"
+            >
+              <i class="ph ph-caret-left"></i>
+            </div>
+            <div
+              class="ara-next2 size-8 sm:size-12 flex justify-center items-center bg-p1 rounded-full text-white text-lg sm:text-2xl -mr-3 sm:-mr-6"
+            >
+              <i class="ph ph-caret-right"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="sbp-30 stp-30">
+      <div
+        class="bg-p1 py-20 rounded-3xl container flex justify-center items-center flex-col text-white"
+      >
+        <div
+          class="flex justify-start items-center gap-3 text-white relative z-20 text-3xl font-bold"
+        >
+          <img src="./assets/image/favicon.png" alt="" class="size-8" />
+          <a href="#">Airbook</a>
+        </div>
+
+        <div class="flex justify-center items-center gap-4 pt-8">
+          <div class="">
+            <img src="./assets/image/app-store-badge.png" alt="" />
+          </div>
+          <div class="">
+            <img src="./assets/image/google-play-badge.png" alt="" />
+          </div>
+        </div>
+        <div class="flex justify-center items-center gap-3 pt-6">
+          <i class="ph ph-facebook-logo text-2xl"></i>
+          <i class="ph ph-x-logo text-2xl"></i>
+          <i class="ph ph-instagram-logo text-2xl"></i>
+        </div>
+        <p class="pt-6">@ 2024, All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- OnBoarding Screen Start -->
+    <!-- OnBoarding Screen End -->
+    <!-- ==== js dependencies start ==== -->
+    <script src="./index.js"></script>
+    <script src="./assets/js/plugins/plugins.js"></script>
+    <script src="./assets/js/plugins/plugin-custom.js"></script>
+  </body>
+</html>
